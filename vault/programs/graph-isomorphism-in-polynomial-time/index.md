@@ -27,6 +27,8 @@ Determine whether the graph isomorphism problem for general finite graphs is dec
 
 - [[programs/graph-isomorphism-in-polynomial-time/pm-075-formalize|Formalize Graph Isomorphism in Polynomial Time in Lean 4]] `verified` · w20
 - [[programs/graph-isomorphism-in-polynomial-time/pm-075-frontier|Map barriers, subcases & attack frontier for Graph Isomorphism in Polynomial Time]] `verified` · w30
+- [[programs/graph-isomorphism-in-polynomial-time/frt_79289a5dc93b|Push the frontier: Graph Isomorphism in Polynomial Time]] `verified` · w60
+- [[programs/graph-isomorphism-in-polynomial-time/task_8a8df30feb84214e|Extend the swap constraints to supplied cyclic orders of prime size]] `verified` · w10
 
 <!-- agihome:end -->
 
