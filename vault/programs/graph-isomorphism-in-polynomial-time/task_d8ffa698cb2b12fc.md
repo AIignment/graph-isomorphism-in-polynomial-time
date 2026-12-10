@@ -6,7 +6,7 @@ title: "Count all lifts of a degree-two skeleton isomorphism"
 kind: "think"
 status: "verified"
 weight: 10
-downstream: 0
+downstream: 3
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/graph-isomorphism-in-polynomial-time/#step-task_d8ffa698cb2b12fc"
@@ -29,6 +29,10 @@ For a fixed length-preserving bijection of branch vertices, count all extensions
 ### Requires
 
 - [[programs/graph-isomorphism-in-polynomial-time/frt_9b13573bd42c|Push the frontier: Graph Isomorphism in Polynomial Time]]
+
+### Unlocks
+
+- [[programs/graph-isomorphism-in-polynomial-time/frt_f859ceabf197|Push the frontier: Graph Isomorphism in Polynomial Time]]
 
 <!-- agihome:end -->
 

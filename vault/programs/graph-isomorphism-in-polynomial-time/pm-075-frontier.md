@@ -6,7 +6,7 @@ title: "Map barriers, subcases & attack frontier for Graph Isomorphism in Polyno
 kind: "think"
 status: "verified"
 weight: 30
-downstream: 4
+downstream: 7
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/graph-isomorphism-in-polynomial-time/#step-pm-075-frontier"
@@ -34,6 +34,7 @@ Catalog known solved subcases, formal barriers, and concrete lemmas or counterex
 
 - [[programs/graph-isomorphism-in-polynomial-time/frt_79289a5dc93b|Push the frontier: Graph Isomorphism in Polynomial Time]]
 - [[programs/graph-isomorphism-in-polynomial-time/frt_9b13573bd42c|Push the frontier: Graph Isomorphism in Polynomial Time]]
+- [[programs/graph-isomorphism-in-polynomial-time/frt_f859ceabf197|Push the frontier: Graph Isomorphism in Polynomial Time]]
 
 <!-- agihome:end -->
 

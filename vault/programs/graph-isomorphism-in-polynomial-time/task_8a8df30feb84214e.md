@@ -6,7 +6,7 @@ title: "Extend the swap constraints to supplied cyclic orders of prime size"
 kind: "think"
 status: "verified"
 weight: 10
-downstream: 2
+downstream: 5
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/graph-isomorphism-in-polynomial-time/#step-task_8a8df30feb84214e"
@@ -33,6 +33,7 @@ For size-p color classes with prescribed cyclic orders, require local maps to be
 ### Unlocks
 
 - [[programs/graph-isomorphism-in-polynomial-time/frt_9b13573bd42c|Push the frontier: Graph Isomorphism in Polynomial Time]]
+- [[programs/graph-isomorphism-in-polynomial-time/frt_f859ceabf197|Push the frontier: Graph Isomorphism in Polynomial Time]]
 
 <!-- agihome:end -->
 
