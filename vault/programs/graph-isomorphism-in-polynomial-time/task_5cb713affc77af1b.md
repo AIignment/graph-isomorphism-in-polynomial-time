@@ -6,7 +6,7 @@ title: "Give a direct modular form for a two-class stabilizer"
 kind: "think"
 status: "verified"
 weight: 10
-downstream: 0
+downstream: 1
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/graph-isomorphism-in-polynomial-time/#step-task_5cb713affc77af1b"

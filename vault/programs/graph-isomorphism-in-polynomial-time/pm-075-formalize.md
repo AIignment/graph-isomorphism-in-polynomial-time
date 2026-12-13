@@ -6,7 +6,7 @@ title: "Formalize Graph Isomorphism in Polynomial Time in Lean 4"
 kind: "think"
 status: "verified"
 weight: 20
-downstream: 8
+downstream: 9
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/graph-isomorphism-in-polynomial-time/#step-pm-075-formalize"

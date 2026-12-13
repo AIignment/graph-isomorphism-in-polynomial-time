@@ -6,7 +6,7 @@ title: "Push the frontier: Graph Isomorphism in Polynomial Time"
 kind: "think"
 status: "verified"
 weight: 60
-downstream: 2
+downstream: 3
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/graph-isomorphism-in-polynomial-time/#step-frt_f859ceabf197"

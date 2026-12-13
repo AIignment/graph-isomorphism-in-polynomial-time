@@ -6,7 +6,7 @@ title: "Count all lifts of a degree-two skeleton isomorphism"
 kind: "think"
 status: "verified"
 weight: 10
-downstream: 3
+downstream: 4
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/graph-isomorphism-in-polynomial-time/#step-task_d8ffa698cb2b12fc"

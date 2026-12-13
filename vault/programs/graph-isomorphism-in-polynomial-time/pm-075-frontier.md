@@ -6,7 +6,7 @@ title: "Map barriers, subcases & attack frontier for Graph Isomorphism in Polyno
 kind: "think"
 status: "verified"
 weight: 30
-downstream: 7
+downstream: 8
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/graph-isomorphism-in-polynomial-time/#step-pm-075-frontier"
