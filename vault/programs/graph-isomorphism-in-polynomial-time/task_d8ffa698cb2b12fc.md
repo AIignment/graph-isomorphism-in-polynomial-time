@@ -32,6 +32,7 @@ For a fixed length-preserving bijection of branch vertices, count all extensions
 
 ### Unlocks
 
+- [[programs/graph-isomorphism-in-polynomial-time/frt_2cf8a712bd6c|Push the frontier: Graph Isomorphism in Polynomial Time]]
 - [[programs/graph-isomorphism-in-polynomial-time/frt_f859ceabf197|Push the frontier: Graph Isomorphism in Polynomial Time]]
 
 <!-- agihome:end -->

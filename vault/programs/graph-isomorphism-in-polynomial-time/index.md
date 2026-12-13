@@ -33,6 +33,7 @@ Determine whether the graph isomorphism problem for general finite graphs is dec
 - [[programs/graph-isomorphism-in-polynomial-time/task_d8ffa698cb2b12fc|Count all lifts of a degree-two skeleton isomorphism]] `verified` · w10
 - [[programs/graph-isomorphism-in-polynomial-time/frt_f859ceabf197|Push the frontier: Graph Isomorphism in Polynomial Time]] `verified` · w60
 - [[programs/graph-isomorphism-in-polynomial-time/task_4a8b31146d8f01e0|Count all prescribed-rotation isomorphisms with composite class sizes]] `verified` · w10
+- [[programs/graph-isomorphism-in-polynomial-time/frt_2cf8a712bd6c|Push the frontier: Graph Isomorphism in Polynomial Time]] `open` · w60
 - [[programs/graph-isomorphism-in-polynomial-time/task_5cb713affc77af1b|Give a direct modular form for a two-class stabilizer]] `verified` · w10
 
 <!-- agihome:end -->

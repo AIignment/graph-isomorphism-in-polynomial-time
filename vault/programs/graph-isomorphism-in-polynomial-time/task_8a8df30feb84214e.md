@@ -32,6 +32,7 @@ For size-p color classes with prescribed cyclic orders, require local maps to be
 
 ### Unlocks
 
+- [[programs/graph-isomorphism-in-polynomial-time/frt_2cf8a712bd6c|Push the frontier: Graph Isomorphism in Polynomial Time]]
 - [[programs/graph-isomorphism-in-polynomial-time/frt_9b13573bd42c|Push the frontier: Graph Isomorphism in Polynomial Time]]
 - [[programs/graph-isomorphism-in-polynomial-time/frt_f859ceabf197|Push the frontier: Graph Isomorphism in Polynomial Time]]
 

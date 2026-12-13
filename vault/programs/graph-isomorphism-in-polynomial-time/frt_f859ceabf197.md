@@ -37,6 +37,7 @@ Determine whether the graph isomorphism problem for general finite graphs is dec
 
 ### Unlocks
 
+- [[programs/graph-isomorphism-in-polynomial-time/frt_2cf8a712bd6c|Push the frontier: Graph Isomorphism in Polynomial Time]]
 - [[programs/graph-isomorphism-in-polynomial-time/task_4a8b31146d8f01e0|Count all prescribed-rotation isomorphisms with composite class sizes]]
 
 <!-- agihome:end -->

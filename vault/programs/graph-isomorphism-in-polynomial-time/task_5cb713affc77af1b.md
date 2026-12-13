@@ -30,6 +30,10 @@ For a subgroup of Z/m×Z/n, express membership by restrictions on each projectio
 
 - [[programs/graph-isomorphism-in-polynomial-time/task_4a8b31146d8f01e0|Count all prescribed-rotation isomorphisms with composite class sizes]]
 
+### Unlocks
+
+- [[programs/graph-isomorphism-in-polynomial-time/frt_2cf8a712bd6c|Push the frontier: Graph Isomorphism in Polynomial Time]]
+
 <!-- agihome:end -->
 
 ## Notes
